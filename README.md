@@ -1,3 +1,5 @@
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/4e4f8a51-f854-4ec6-97d9-560831da2bc8" />
+
 # E-Commerce Data Analysis Project
 
 ## Project Title
